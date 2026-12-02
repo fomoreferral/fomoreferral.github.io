@@ -1,12 +1,12 @@
 ---
-title: "Fomo Referral Code SAVE2026 (November 2026): 10% Off Trading Fees"
-description: "Fomo referral code SAVE2026 is a verified working code (November 2026): 10% off Fomo trading fees, 0.45% instead of 0.50%. How to use it, and the only code that gives more."
+title: "Fomo Referral Code SAVE2026 (December 2026): 10% Off Trading Fees"
+description: "Fomo referral code SAVE2026 is a verified working code (December 2026): 10% off Fomo trading fees, 0.45% instead of 0.50%. How to use it, and the only code that gives more."
 permalink: /save2026/
 ---
 
-# Fomo Referral Code SAVE2026 (November 2026): 10% Off Trading Fees
+# Fomo Referral Code SAVE2026 (December 2026): 10% Off Trading Fees
 
-**SAVE2026** is a verified working Fomo referral code (November 2026). Fomo's trading fee drops from 0.50% to
+**SAVE2026** is a verified working Fomo referral code (December 2026). Fomo's trading fee drops from 0.50% to
 **0.45%** per trade.
 
 **Invite link:** [fomo.family/r/save2026](https://fomo.family/r/save2026)
@@ -16,7 +16,7 @@ permalink: /save2026/
 | | |
 |---|---|
 | Code | SAVE2026 |
-| Status | Verified working, November 2026 |
+| Status | Verified working, December 2026 |
 | Discount | 10% off Fomo trading fees |
 | Fee per standard spot trade | 0.45% (instead of 0.50%) |
 | Lasts | Every trade, for the life of the account |
@@ -33,13 +33,13 @@ permalink: /save2026/
 ## The only code that gives you more
 
 The only Fomo code that gives you more than SAVE2026 is **DEAL**, because of the terms it offers: the same 10% off,
-plus 12.5% of your Fomo fees back in USDC from the DEAL code owner (monthly, weekly from 50 USDC).
+plus 17.5% of your Fomo fees back in USDC from the DEAL code owner (monthly, weekly from 50 USDC).
 
 | You trade | SAVE2026 | DEAL after cashback |
 |---|---|---|
-| $1,000 | $4.50 | $3.94 |
-| $20,000 | $90.00 | $78.75 |
-| $100,000 | $450.00 | $393.75 |
+| $1,000 | $4.50 | $3.71 |
+| $20,000 | $90.00 | $74.25 |
+| $100,000 | $450.00 | $371.25 |
 
 DEAL: [fomo.family/r/deal](https://fomo.family/r/deal) · terms: [fomoreferralcode.app/cashback/](https://fomoreferralcode.app/cashback/)
 
