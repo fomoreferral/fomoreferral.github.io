@@ -1,21 +1,21 @@
 ---
 title: "Kod polecający Fomo DEAL (2026): link fomo.family/r/deal – 10% zniżki + cashback z opłat"
-description: "Kod polecający Fomo DEAL: otwórz fomo.family/r/deal przed rejestracją. Płacisz 0,45% zamiast 0,50%, a właściciel kodu oddaje 12,5% opłat Fomo w USDC."
+description: "Kod polecający Fomo DEAL: otwórz fomo.family/r/deal przed rejestracją. Płacisz 0,45% zamiast 0,50%, a właściciel kodu oddaje 17,5% opłat Fomo w USDC."
 lang: pl
 permalink: /pl/
 ---
 
 # Kod polecający Fomo DEAL (2026): link fomo.family/r/deal – 10% zniżki + cashback z opłat
 
-Kod polecający Fomo z tego przewodnika to **DEAL**. Działa tylko przy zakładaniu konta, przez link zaproszenia [fomo.family/r/deal](https://fomo.family/r/deal) otwarty przed rejestracją. Oferta to 10% Off + Fee Cashback (10% zniżki + zwrot części opłat): Fomo obniża opłatę transakcyjną z 0,50% do 0,45%, a właściciel kodu DEAL oddaje ci w USDC 12,5% opłat, które płacisz w Fomo. Sam Fomo nie wypłaca żadnego cashbacku. Tę część płaci właściciel kodu.
+Kod polecający Fomo z tego przewodnika to **DEAL**. Działa tylko przy zakładaniu konta, przez link zaproszenia [fomo.family/r/deal](https://fomo.family/r/deal) otwarty przed rejestracją. Oferta to 10% Off + Fee Cashback (10% zniżki + zwrot części opłat): Fomo obniża opłatę transakcyjną z 0,50% do 0,45%, a właściciel kodu DEAL oddaje ci w USDC 17,5% opłat, które płacisz w Fomo. Sam Fomo nie wypłaca żadnego cashbacku. Tę część płaci właściciel kodu.
 
 | Kod polecający | Zniżka | Efektywna opłata spot | Kto może go użyć |
 |---|---|---|---|
 | DEAL | 10% na opłatach transakcyjnych | 0,45% (zamiast 0,50%) | Nowe konta, przy rejestracji |
 
-Te 10% to standardowa zniżka Fomo, identyczna przy każdym kodzie. DEAL dokłada do niej 12,5% cashbacku od opłat, wypłacanego przez właściciela kodu.
+Te 10% to standardowa zniżka Fomo, identyczna przy każdym kodzie. DEAL dokłada do niej 17,5% cashbacku od opłat, wypłacanego przez właściciela kodu.
 
-*Fakty sprawdzone w centrum pomocy Fomo 22 października 2026.*
+*Fakty sprawdzone w centrum pomocy Fomo 1 grudnia 2026.*
 
 ## Kod polecający, kod zaproszenia czy kod promocyjny Fomo?
 
@@ -26,7 +26,7 @@ Szukasz kodu promocyjnego Fomo z bonusem na start? Strony pomocy Fomo opisują t
 ### Co daje Fomo, a co dokłada właściciel kodu
 
 - **Fomo:** 10% mniej przy każdej transakcji, automatycznie. Opłata spot spada z 0,50% do 0,45%.
-- **Właściciel kodu DEAL:** Fomo przekazuje właścicielowi kodu 25% opłat transakcyjnych osób, które zarejestrowały się z jego kodem. Ten udział pochodzi z opłaty, którą i tak płacisz, więc nic nie dopłacasz. Właściciel kodu DEAL oddaje połowę tego udziału: 12,5% twoich opłat Fomo, w USDC.
+- **Właściciel kodu DEAL:** Fomo przekazuje właścicielowi kodu 25% opłat transakcyjnych osób, które zarejestrowały się z jego kodem. Ten udział pochodzi z opłaty, którą i tak płacisz, więc nic nie dopłacasz. Właściciel kodu DEAL oddaje większość tego udziału: 17,5% twoich opłat Fomo, w USDC.
 
 Krótko: zniżka jest od Fomo, cashback od właściciela kodu. Sama zniżka z DEAL nie jest większa niż z innych kodów.
 
@@ -34,14 +34,14 @@ Krótko: zniżka jest od Fomo, cashback od właściciela kodu. Sama zniżka z DE
 
 Handel spot przy standardowej opłacie. Opłaty sieciowe nie są tu wliczone.
 
-| Obrót | Bez kodu (0,50%) | Z dowolnym kodem (0,45%) | Cashback DEAL (12,5%) | Netto z DEAL |
+| Obrót | Bez kodu (0,50%) | Z dowolnym kodem (0,45%) | Cashback DEAL (17,5%) | Netto z DEAL |
 |---|---|---|---|---|
 | 1000 USD | 5,00 USD | 4,50 USD | 0,56 USD | 3,94 USD |
-| 10 000 USD | 50,00 USD | 45,00 USD | 5,63 USD | 39,37 USD |
+| 10 000 USD | 50,00 USD | 45,00 USD | 7,88 USD | 37,12 USD |
 | 50 000 USD | 250,00 USD | 225,00 USD | 28,13 USD | 196,87 USD |
-| 100 000 USD | 500,00 USD | 450,00 USD | 56,25 USD | 393,75 USD |
+| 100 000 USD | 500,00 USD | 450,00 USD | 78,75 USD | 371,25 USD |
 
-Po cashbacku stawka netto z DEAL to 0,39375% za transakcję, czyli około 21% mniej niż 0,50%. Kupno i późniejsza sprzedaż to dwie transakcje, każda z własną opłatą.
+Po cashbacku stawka netto z DEAL to 0,37125% za transakcję, czyli około 26% mniej niż 0,50%. Kupno i późniejsza sprzedaż to dwie transakcje, każda z własną opłatą.
 
 Na Solanie najtańsza trasa ma opłaty minimalne przy małych kwotach, na przykład 0,10 USDC poniżej 5 USDC. Trasa może się zmieniać między transakcjami, a Fomo nie wyjaśnia, jak zniżka 10% działa przy tych opłatach minimalnych. Wybrane główne tokeny kosztują 0,05% za transakcję. Niektóre tokeny mają też własną opłatę kontraktu, ustawioną przez twórcę i osobną od opłaty Fomo.
 
@@ -61,9 +61,9 @@ Fomo działa na siedmiu sieciach z jednego salda: Solana, Base, BNB Chain, Monad
 ## Wypłaty cashbacku: kiedy i jak
 
 - **Kto płaci:** właściciel kodu DEAL, nie Fomo.
-- **Od czego:** 12,5% opłat Fomo za spot i perps. Opłaty sieciowe i własna opłata Hyperliquid się nie liczą.
+- **Od czego:** 17,5% opłat Fomo za spot i perps. Opłaty sieciowe i własna opłata Hyperliquid się nie liczą.
 - **Gdzie trafia:** USDC na twoje konto Fomo w aplikacji. Nie trzeba się nigdzie zapisywać ani podawać adresu portfela.
-- **Jak często:** co miesiąc, bez względu na kwotę. Gdy niewypłacona suma dojdzie do 50 USDC, wypłaty przychodzą co tydzień, w weekend. Ten próg to około 400 USDC opłat, czyli mniej więcej 89 000 USD obrotu w miesiącu.
+- **Jak często:** co miesiąc, bez względu na kwotę. Gdy niewypłacona suma dojdzie do 50 USDC, wypłaty przychodzą co tydzień, w weekend. Ten próg to około 286 USDC opłat, czyli mniej więcej 63 500 USD obrotu w miesiącu.
 - **Od kiedy:** liczone od pierwszej transakcji, bez daty końcowej.
 
 Pełne warunki są po angielsku: [warunki cashbacku DEAL](https://fomocodereferrals.com/cashback/).
@@ -74,7 +74,7 @@ Pełne warunki są po angielsku: [warunki cashbacku DEAL](https://fomocodereferr
 
 ### Czy DEAL daje większą zniżkę niż inne kody?
 
-Nie. Fomo daje te same 10% przy każdym kodzie. Różnicę robi cashback 12,5%, który wypłaca właściciel kodu DEAL, a nie Fomo.
+Nie. Fomo daje te same 10% przy każdym kodzie. Różnicę robi cashback 17,5%, który wypłaca właściciel kodu DEAL, a nie Fomo.
 
 ### Czy kod promocyjny Fomo daje bonus za rejestrację?
 
@@ -97,6 +97,6 @@ Nie. Wystarczy konto założone przez fomo.family/r/deal. USDC trafia prosto na 
 - [Pomoc Fomo: czym jest Fomo](https://help.fomo.family/en/articles/15170883-what-is-fomo)
 - [Warunki cashbacku DEAL](https://fomocodereferrals.com/cashback/) (po angielsku)
 
-*Właściciel kodu DEAL otrzymuje prowizję polecającą od Fomo i połowę z niej oddaje jako cashback. Brak powiązań z Fomo. To nie jest porada finansowa.*
+*Właściciel kodu DEAL otrzymuje prowizję polecającą od Fomo i większość z niej oddaje jako cashback. Brak powiązań z Fomo. To nie jest porada finansowa.*
 
-*The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.*
+*The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.*
