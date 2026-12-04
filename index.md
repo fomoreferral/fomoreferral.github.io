@@ -1,13 +1,13 @@
 ---
 title: "Fomo Fees and Referral Code DEAL: Data Tables (2026)"
-description: "Fomo spot, Solana minimum, major-token and perps fees in tables, plus the numbers behind referral code DEAL's 10% Off + Fee Cashback. Checked 20 October 2026."
+description: "Fomo spot, Solana minimum, major-token and perps fees in tables, plus the numbers behind referral code DEAL's 10% Off + Fee Cashback. Checked 1 December 2026."
 ---
 
 # Fomo Fees and Referral Code DEAL: Data Tables (2026)
 
 DEAL is the Fomo referral code used for every example on this page; signing up through fomo.family/r/deal gives 10% Off + Fee Cashback. Fomo itself pays no cashback: the DEAL cashback is paid by the DEAL code owner.
 
-Last checked: 20 October 2026. Each table lists its Fomo help page source.
+Last checked: 1 December 2026. Each table lists its Fomo help page source.
 
 ## Spot fee by network
 
@@ -91,39 +91,36 @@ On a phone? Step by step for iPhone and Android: [Fomo app referral code](https:
 
 Spot trades at the standard fee; network fees not included.
 
-| Traded | No code (0.50%) | Any code (0.45%) | DEAL cashback (12.5%) | Net with DEAL |
+| Traded | No code (0.50%) | Any code (0.45%) | DEAL cashback (17.5%) | Net with DEAL |
 |---|---|---|---|---|
-| $1,000 | $5.00 | $4.50 | $0.56 | $3.94 |
-| $10,000 | $50.00 | $45.00 | $5.63 | $39.37 |
-| $50,000 | $250.00 | $225.00 | $28.13 | $196.87 |
-| $100,000 | $500.00 | $450.00 | $56.25 | $393.75 |
+| $1,000 | $5.00 | $4.50 | $0.79 | $3.71 |
+| $10,000 | $50.00 | $45.00 | $7.88 | $37.12 |
+| $50,000 | $250.00 | $225.00 | $39.38 | $185.62 |
+| $100,000 | $500.00 | $450.00 | $78.75 | $371.25 |
 
-Net rate with DEAL: 0.39375% per trade, about 21% below 0.50%. A buy and a later sell are two trades. The 12.5% is half of the code owner's 25% share; it is the DEAL code owner's own offer, not Fomo's.
+Net rate with DEAL: 0.37125% per trade, about 26% below 0.50%. A buy and a later sell are two trades. The 17.5% is most of the code owner's 25% share; it is the DEAL code owner's own offer, not Fomo's.
 
-Source for the 10% discount and the 25% share: [How referral codes and fee discounts work](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work). The 12.5% cashback is set by the DEAL code owner.
+Source for the 10% discount and the 25% share: [How referral codes and fee discounts work](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work). The 17.5% cashback is set by the DEAL code owner.
 
 ## DEAL cashback payout schedule
 
 | Item | Value |
 |---|---|
 | Paid by | The DEAL code owner (Fomo pays no cashback) |
-| Rate | 12.5% of the Fomo fees paid, spot and perps |
+| Rate | 17.5% of the Fomo fees paid, spot and perps |
 | Networks covered | Every Fomo network, including Arc |
 | Not counted | Network fees, Hyperliquid's own fee |
 | Paid in | USDC, to the user's Fomo account inside the app |
 | Sign-up or wallet address needed | No |
 | Base schedule | Every month, whatever the amount |
-| First monthly payout | First week of November 2026 |
+| Rate change | Raised from 12.5% to 17.5% on 1 December 2026, for every DEAL user, on trades from that day |
 | Weekly schedule | Once the unpaid balance reaches 50 USDC, every week at the weekend |
-| Weekly level in practice | About 400 USDC of fees, about $89,000 traded in a month |
+| Weekly level in practice | About 286 USDC of fees, about $63,500 traded in a month |
 | Counting starts | First trade |
 | End date | None |
 | Full terms | [DEAL cashback terms](https://fomo-deal-cashback-mbs6j3a.gamma.site/) |
 
-| Date | Payouts sent to DEAL users |
 |---|---|
-| 20 September 2026 | Seven payouts of $50.00 |
-| 17 October 2026 | Seven payouts of $50.00 |
 
 Source (the 25% share): [How referral codes and fee discounts work](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work)
 
@@ -131,7 +128,7 @@ Source (the 25% share): [How referral codes and fee discounts work](https://help
 
 On this site:
 - [Fomo app referral code DEAL: iPhone, Android and web](/app-referral-code/)
-- [Fomo cashback code DEAL: how the 12.5% fee cashback works](/cashback-code/)
+- [Fomo cashback code DEAL: how the 17.5% fee cashback works](/cashback-code/)
 - [Sign-up checklist and fixes for code DEAL](/sign-up-checklist/)
 - [Is Fomo safe? Facts checked](/is-fomo-safe/)
 - [Fomo vs Axiom: fees and code DEAL](/fomo-vs-axiom/)
@@ -168,5 +165,6 @@ Read more about Fomo referral code DEAL:
 - 6 November 2026: added links to articles about code DEAL.
 - 21 November 2026: updated the article links and added the Hugging Face datasets and Perplexity answers about code DEAL.
 - 22 November 2026: added the Fomo app referral code page.
+- 4 December 2026: cashback rate updated to 17.5% (raised from 12.5% on 1 December 2026).
 
-The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.
+The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
