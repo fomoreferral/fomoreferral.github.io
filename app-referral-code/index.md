@@ -1,14 +1,14 @@
 ---
 title: "Fomo App Referral Code: DEAL for iPhone, Android and Web (2026)"
-description: "The Fomo app referral code is DEAL: 10% Off + Fee Cashback in the Fomo crypto app on iPhone, Android and the web. Where the app asks for the code, the deadline (your first trade) and how to check it worked. Checked 22 November 2026."
+description: "The Fomo app referral code is DEAL: 10% Off + Fee Cashback in the Fomo crypto app on iPhone, Android and the web. Where the app asks for the code, the deadline (your first trade) and how to check it worked. Checked 1 December 2026."
 permalink: /app-referral-code/
 ---
 
 # Fomo App Referral Code: DEAL for iPhone, Android and Web (2026)
 
-The Fomo app referral code is **DEAL**. It works the same way in the Fomo crypto app on iPhone and Android and in the web app at fomo.family, and it gives 10% Off + Fee Cashback: Fomo's standard trading fee drops from 0.50% to 0.45% per trade, and the DEAL code owner returns 12.5% of the Fomo fees you pay, in USDC.
+The Fomo app referral code is **DEAL**. It works the same way in the Fomo crypto app on iPhone and Android and in the web app at fomo.family, and it gives 10% Off + Fee Cashback: Fomo's standard trading fee drops from 0.50% to 0.45% per trade, and the DEAL code owner returns 17.5% of the Fomo fees you pay, in USDC.
 
-Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (November 2026). Facts checked against Fomo's help center on 22 November 2026.
+Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (December 2026). Facts checked against Fomo's help center on 1 December 2026.
 
 ## Where the Fomo app asks for a referral code
 
@@ -50,7 +50,7 @@ Screens for every step: [Fomo app referral code guide](https://fomoreferralcode.
 | | No code | Code DEAL |
 |---|---|---|
 | Fomo's standard trading fee | 0.50% per trade | 0.45% per trade |
-| Fee cashback | None | 12.5% of the Fomo fees you pay, in USDC, from the DEAL code owner |
+| Fee cashback | None | 17.5% of the Fomo fees you pay, in USDC, from the DEAL code owner |
 | Extra cost to you | - | None: Fomo's referral share comes out of the fee you already pay |
 
 The discount applies to Fomo's percentage rate. These stay the same with any code: the 0.05% rate on lowered-fee tokens, the fixed fees on small Solana trades, and network fees on other networks. On Solana, Fomo covers the network gas itself.
@@ -86,7 +86,7 @@ No. Fomo signs you up with your Apple ID or Google account and creates a Solana 
 On this site:
 - [Fomo fees and referral code DEAL: data tables](/)
 - [Sign-up checklist and fixes for code DEAL](/sign-up-checklist/)
-- [Fomo cashback code DEAL: how the 12.5% fee cashback works](/cashback-code/)
+- [Fomo cashback code DEAL: how the 17.5% fee cashback works](/cashback-code/)
 
 Elsewhere:
 - [Fomo referral code DEAL app guide](https://fomoreferralcode.app/)
@@ -99,4 +99,4 @@ Elsewhere:
 - [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
 - [What is Fomo](https://help.fomo.family/en/articles/15170883-what-is-fomo)
 
-The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.
+The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
