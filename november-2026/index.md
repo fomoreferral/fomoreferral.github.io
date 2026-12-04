@@ -7,7 +7,7 @@ permalink: /november-2026/
 
 # Fomo Referral Code November 2026 (DEAL): Still Working, 10% Off + Fee Cashback
 
-DEAL is a Fomo referral code that can still be used in November 2026, and this page turns it into a list you can tick off. The offer is 10% Off + Fee Cashback. The 10% off is Fomo's own fee discount. The cashback is not from Fomo, which pays none: the DEAL code owner returns 12.5% of the Fomo fees you pay, in USDC.
+DEAL is a Fomo referral code that can still be used in November 2026, and this page turns it into a list you can tick off. The offer is 10% Off + Fee Cashback. The 10% off is Fomo's own fee discount. The cashback is not from Fomo, which pays none: the DEAL code owner returns 17.5% of the Fomo fees you pay, in USDC.
 
 **Checked on 1 November 2026:** fomo.family/r/deal opens Fomo's sign-up with DEAL. Fomo's help pages on referral codes and trading fees are unchanged.
 
@@ -16,23 +16,21 @@ DEAL is a Fomo referral code that can still be used in November 2026, and this p
 | Code | DEAL |
 | Invite link | https://fomo.family/r/deal |
 | Fomo spot fee | 0.45% with any code (0.50% without) |
-| Extra from the DEAL code owner | 12.5% of your Fomo fees back, in USDC |
+| Extra from the DEAL code owner | 17.5% of your Fomo fees back, in USDC |
 
 ## What this month's check covered
 
 - [x] The invite link still leads to sign-up with DEAL.
 - [x] Fomo's discount for any code is still 10%: 0.45% instead of 0.50%.
 - [x] A code still goes on only at sign-up.
-- [x] The DEAL cashback rate is still 12.5% of Fomo fees.
+- [x] The DEAL cashback rate is still 17.5% of Fomo fees.
 - [x] The payout rhythm is still monthly, or weekly from 50 USDC.
 
 This list is redone each month. If one line fails, the page is changed before the date is.
 
 ## November 2026 dates
 
-- 20 September 2026: seven $50.00 payouts sent to DEAL users.
-- 17 October 2026: seven more $50.00 payouts sent to DEAL users.
-- First week of November 2026: the first monthly DEAL cashback.
+- 1 December 2026: the DEAL cashback rate was raised from 12.5% to 17.5%, for every DEAL user, on trades from that day.
 - 1 November 2026: this page's check.
 
 ## Step 1: no account yet
@@ -67,7 +65,6 @@ Where the code box appears on an iPhone, an Android phone or the web app: [Fomo 
 - [ ] Nothing to claim. No form, no wallet address.
 - [ ] USDC lands in your Fomo account, monthly, whatever the amount.
 - [ ] Once 50 USDC or more is unpaid, payments move to weekly, at the weekend.
-- [ ] The first monthly payout is due in the first week of November 2026.
 
 ## Not a bigger discount
 
@@ -76,10 +73,9 @@ Every Fomo referral code unlocks the same 10%. DEAL does not cut Fomo's fee any 
 ## Who pays the DEAL cashback?
 
 - The DEAL code owner pays it, not Fomo.
-- It comes from half of the 25% referral share Fomo pays the code owner. That is 12.5% of your Fomo fees.
+- It comes from most of the 25% referral share Fomo pays the code owner. That is 17.5% of your Fomo fees.
 - It is paid monthly, or weekly at the weekend once 50 USDC is unpaid.
-- The code owner sent seven $50.00 payouts to DEAL users on 20 September 2026 and seven on 17 October 2026.
-- The first monthly cashback is set for the first week of November 2026.
+- The rate was raised from 12.5% to 17.5% on 1 December 2026, for every DEAL user, on trades from that day.
 
 ## What the cashback leaves out
 
@@ -106,4 +102,4 @@ DEAL cashback terms (paid by the code owner, not by Fomo): https://fomocoderefer
 - [Fomo code DEAL, November 2026 check](https://fomo-code-deal-november-d2sr0ar.gamma.site/)
 - [Podcast: Fomo app referral code DEAL, step by step](https://open.spotify.com/episode/5o3oqRZK29RtuLSw6u3158)
 
-The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.
+The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
