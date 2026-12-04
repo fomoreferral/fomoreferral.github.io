@@ -1,6 +1,6 @@
 ---
 title: "Is Fomo App Safe? What to Check Before You Sign Up With Code DEAL (2026)"
-description: "Is the Fomo app safe? A plain checklist on custody, sign-in, fees, risky tokens, perps and U.S. limits, plus how code DEAL works. Checked 20 October 2026."
+description: "Is the Fomo app safe? A plain checklist on custody, sign-in, fees, risky tokens, perps and U.S. limits, plus how code DEAL works. Checked 1 December 2026."
 permalink: /is-fomo-safe/
 ---
 
@@ -8,7 +8,7 @@ permalink: /is-fomo-safe/
 
 If you plan to join Fomo with referral code DEAL through the invite link fomo.family/r/deal, run through this safety checklist first. Fomo is a real app from a real company, FOMO Labs, Inc. Its strong points: it does not hold your funds, and it shows its fee before every trade. Its weak points: no regulator licenses it, trades can't be undone, and many tokens on it can crash or become impossible to sell.
 
-Last checked: 20 October 2026
+Last checked: 1 December 2026
 
 ## What should you check, point by point?
 
@@ -59,16 +59,16 @@ No. Fomo's Terms of Service say no regulator has registered or licensed it, and 
 DEAL is a Fomo username, like every referral code. It changes what you pay, not how your account is secured. Through fomo.family/r/deal you get 10% Off + Fee Cashback, from two different payers:
 
 - **The 10% off comes from Fomo.** Your fee drops from 0.50% to 0.45% per trade. Fomo itself pays no cashback.
-- **The cashback comes from the DEAL code owner.** 12.5% of the Fomo fees you pay returns to your Fomo account in USDC, paid by the DEAL code owner, on every Fomo network including Arc. Network fees and Hyperliquid's own fee don't count.
+- **The cashback comes from the DEAL code owner.** 17.5% of the Fomo fees you pay returns to your Fomo account in USDC, paid by the DEAL code owner, on every Fomo network including Arc. Network fees and Hyperliquid's own fee don't count.
 
-| Traded | No code (0.50%) | Any code (0.45%) | DEAL net (0.39375%) |
+| Traded | No code (0.50%) | Any code (0.45%) | DEAL net (0.37125%) |
 |---|---|---|---|
-| $1,000 | $5.00 | $4.50 | $3.94 |
-| $10,000 | $50.00 | $45.00 | $39.37 |
-| $100,000 | $500.00 | $450.00 | $393.75 |
+| $1,000 | $5.00 | $4.50 | $3.71 |
+| $10,000 | $50.00 | $45.00 | $37.12 |
+| $100,000 | $500.00 | $450.00 | $371.25 |
 
 Spot, standard fee, before network fees. A buy and a later sell are two trades.
 
 Cashback is paid monthly whatever the amount, and weekly at the weekend once the unpaid balance reaches 50 USDC. The code only works at sign-up. Full terms: [DEAL cashback terms](https://fomo-deal-cashback-mbs6j3a.gamma.site/).
 
-The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.
+The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
