@@ -1,6 +1,6 @@
 ---
 title: "Fomo Referral Code DEAL: Sign-Up Checklist and Fixes (2026)"
-description: "Checklist for signing up to Fomo with referral code DEAL (10% Off + Fee Cashback): before, during and after sign-up, plus a table of common problems and what to do. Checked 20 October 2026."
+description: "Checklist for signing up to Fomo with referral code DEAL (10% Off + Fee Cashback): before, during and after sign-up, plus a table of common problems and what to do. Checked 1 December 2026."
 permalink: /sign-up-checklist/
 ---
 
@@ -8,9 +8,9 @@ permalink: /sign-up-checklist/
 
 The Fomo referral code is DEAL, and this checklist is about making it stick: open fomo.family/r/deal before your Fomo account exists and you get 10% Off + Fee Cashback.
 
-The 10% off trading fees is Fomo's own referral discount, identical for every code. The fee cashback, 12.5% of the Fomo fees you pay in USDC, is added by the DEAL code owner. Fomo itself pays no cashback.
+The 10% off trading fees is Fomo's own referral discount, identical for every code. The fee cashback, 17.5% of the Fomo fees you pay in USDC, is added by the DEAL code owner. Fomo itself pays no cashback.
 
-Last checked: 20 October 2026.
+Last checked: 1 December 2026.
 
 ## Before you sign up
 
@@ -40,7 +40,7 @@ The same steps for iPhone, Android and the web app, one by one: [Fomo app referr
 |---|---|
 | Fee summary on a spot trade of a regular token, 190 USDC or more | Fomo fee of 0.45%, not 0.50% |
 | The second line of the fee summary | The network fee, shown separately (on Solana, Fomo pays it) |
-| Your Fomo balance after the first payout date | DEAL cashback in USDC: monthly, or weekly at the weekend once 50 USDC is unpaid; first monthly payout in the first week of November 2026 |
+| Your Fomo balance after the first payout date | DEAL cashback in USDC: monthly, or weekly at the weekend once 50 USDC is unpaid |
 
 ## Problems and fixes
 
@@ -60,7 +60,7 @@ The same steps for iPhone, Android and the web app, one by one: [Fomo app referr
 | Referral code | DEAL |
 | Invite link | fomo.family/r/deal |
 | Discount from Fomo | 10% off: 0.45% per trade instead of 0.50% |
-| Cashback from the DEAL code owner | 12.5% of the Fomo fees you pay, in USDC, spot and perps, every Fomo network including Arc |
+| Cashback from the DEAL code owner | 17.5% of the Fomo fees you pay, in USDC, spot and perps, every Fomo network including Arc |
 | Cost to you | Nothing extra; Fomo's 25% referral share comes out of the fee you already pay |
 | Cashback terms | [DEAL cashback terms](https://fomo-deal-cashback-mbs6j3a.gamma.site/) |
 
@@ -71,4 +71,4 @@ The same steps for iPhone, Android and the web app, one by one: [Fomo app referr
 - [What is Fomo](https://help.fomo.family/en/articles/15170883-what-is-fomo)
 - [Depositing with crypto (USDC)](https://help.fomo.family/en/articles/14434419-depositing-with-crypto-usdc)
 
-The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.
+The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
