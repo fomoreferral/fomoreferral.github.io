@@ -1,6 +1,6 @@
 ---
 title: "Fomo vs Axiom Fees (2026): Where Code DEAL Leaves You Paying Less"
-description: "Fomo vs Axiom fees on $1,000, $10,000 and $100,000 trades: 0.39375% net on Fomo with code DEAL against Axiom's 1% to 0.75%. Checked 20 October 2026."
+description: "Fomo vs Axiom fees on $1,000, $10,000 and $100,000 trades: 0.37125% net on Fomo with code DEAL against Axiom's 1% to 0.75%. Checked 1 December 2026."
 permalink: /fomo-vs-axiom/
 ---
 
@@ -8,29 +8,29 @@ permalink: /fomo-vs-axiom/
 
 This page puts Fomo's trading fees next to Axiom's on three trade sizes, with Fomo referral code DEAL applied through the invite link fomo.family/r/deal. In short: on regular spot trades, Fomo with DEAL costs less. On tiny Solana trades and on perps, Axiom's own fee can be lower.
 
-Last checked: 20 October 2026
+Last checked: 1 December 2026
 
 ## How is each fee built?
 
-**Fomo** charges 0.50% per spot trade. Any referral code cuts that to 0.45%. Code DEAL then adds fee cashback: 12.5% of the Fomo fees you pay comes back in USDC, paid by the DEAL code owner. That makes 0.39375% net per trade. Fomo itself pays no cashback. On Solana, Fomo also covers gas, priority fees and token rent. ([Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo))
+**Fomo** charges 0.50% per spot trade. Any referral code cuts that to 0.45%. Code DEAL then adds fee cashback: 17.5% of the Fomo fees you pay comes back in USDC, paid by the DEAL code owner. That makes 0.37125% net per trade. Fomo itself pays no cashback. On Solana, Fomo also covers gas, priority fees and token rent. ([Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo))
 
 **Axiom** charges 1% per trade. Volume cashback lowers the net rate to 0.95% at the entry tier and as low as 0.75% for the most active traders. On Solana you also pay a priority fee and a "bribe" that you set yourself. ([Axiom fees](https://docs.axiom.trade/getting-started/fees/axiom-fees.md), [Axiom Solana fees](https://docs.axiom.trade/getting-started/fees/solana-fees.md))
 
 ## What does each trade size cost?
 
-| Spot trade | Fomo, no code (0.50%) | Fomo, any code (0.45%) | Fomo with DEAL, net (0.39375%) | Axiom (1%) | Axiom entry tier, net (0.95%) | Axiom, most active, net (0.75%) |
+| Spot trade | Fomo, no code (0.50%) | Fomo, any code (0.45%) | Fomo with DEAL, net (0.37125%) | Axiom (1%) | Axiom entry tier, net (0.95%) | Axiom, most active, net (0.75%) |
 |---|---|---|---|---|---|---|
-| $1,000 | $5.00 | $4.50 | $3.94 | $10.00 | $9.50 | $7.50 |
-| $10,000 | $50.00 | $45.00 | $39.37 | $100.00 | $95.00 | $75.00 |
-| $100,000 | $500.00 | $450.00 | $393.75 | $1,000.00 | $950.00 | $750.00 |
+| $1,000 | $5.00 | $4.50 | $3.71 | $10.00 | $9.50 | $7.50 |
+| $10,000 | $50.00 | $45.00 | $37.12 | $100.00 | $95.00 | $75.00 |
+| $100,000 | $500.00 | $450.00 | $371.25 | $1,000.00 | $950.00 | $750.00 |
 
 Platform fees only. Not included: Axiom's priority fee and bribe, and Fomo's network fees on networks other than Solana. A buy and a later sell are two trades, so a round trip doubles each figure.
 
 ## How big is the gap?
 
-Take $10,000 of trading. With DEAL, Fomo's net fee is $39.37. That is $55.63 less than Axiom's entry tier and $35.63 less than its lowest rate. At $100,000, the gap is $556.25 against the entry tier and $356.25 against the lowest rate.
+Take $10,000 of trading. With DEAL, Fomo's net fee is $37.12. That is $55.63 less than Axiom's entry tier and $35.63 less than its lowest rate. At $100,000, the gap is $556.25 against the entry tier and $356.25 against the lowest rate.
 
-DEAL also beats Fomo's own standard rate. Against no code, it saves $10.63 per $10,000, about 21% of the fee.
+DEAL also beats Fomo's own standard rate. Against no code, it saves $12.88 per $10,000, about 26% of the fee.
 
 ## Where can Fomo cost more?
 
@@ -68,4 +68,4 @@ Step by step on iPhone and Android: [Fomo app referral code](https://fomoreferra
 
 Fomo suits phone-first traders and anyone trading across several networks. Axiom suits experienced Solana traders on desktop who want more tools.
 
-The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.
+The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
