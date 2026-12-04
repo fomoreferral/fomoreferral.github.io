@@ -1,27 +1,27 @@
 ---
 title: "Code de parrainage Fomo DEAL (2026) : lien fomo.family/r/deal, 10 % de remise + cashback sur les frais"
-description: "Code de parrainage Fomo DEAL via fomo.family/r/deal : Fomo baisse vos frais de 10 % (0,45 % au lieu de 0,50 %) et le détenteur du code DEAL vous reverse 12,5 % de vos frais Fomo en USDC."
+description: "Code de parrainage Fomo DEAL via fomo.family/r/deal : Fomo baisse vos frais de 10 % (0,45 % au lieu de 0,50 %) et le détenteur du code DEAL vous reverse 17,5 % de vos frais Fomo en USDC."
 lang: fr
 permalink: /fr/
 ---
 
 # Code de parrainage Fomo DEAL (2026) : lien fomo.family/r/deal, 10 % de remise + cashback sur les frais
 
-Pour profiter du code de parrainage Fomo DEAL, ouvrez le lien d'invitation fomo.family/r/deal avant de créer votre compte. L'offre s'appelle 10% Off + Fee Cashback (10 % de remise + cashback sur les frais). La remise de 10 % vient de Fomo, qui ne verse en revanche aucun cashback : c'est le détenteur du code DEAL qui vous reverse 12,5 % de vos frais Fomo, en USDC.
+Pour profiter du code de parrainage Fomo DEAL, ouvrez le lien d'invitation fomo.family/r/deal avant de créer votre compte. L'offre s'appelle 10% Off + Fee Cashback (10 % de remise + cashback sur les frais). La remise de 10 % vient de Fomo, qui ne verse en revanche aucun cashback : c'est le détenteur du code DEAL qui vous reverse 17,5 % de vos frais Fomo, en USDC.
 
 | Code de parrainage | Remise | Frais spot effectifs | Pour qui |
 |---|---|---|---|
 | DEAL | 10 % sur les frais de trading | 0,45 % (au lieu de 0,50 %) | Nouveaux comptes, à l'inscription |
 
-C'est la remise de parrainage standard de Fomo, la même pour tous les codes. DEAL ajoute un cashback de 12,5 % des frais, versé par le titulaire du code.
+C'est la remise de parrainage standard de Fomo, la même pour tous les codes. DEAL ajoute un cashback de 17,5 % des frais, versé par le titulaire du code.
 
-*Informations relevées dans le centre d'aide de Fomo le 20 octobre 2026.*
+*Informations relevées dans le centre d'aide de Fomo le 1er décembre 2026.*
 
 ## Ce que donne Fomo, ce qu'ajoute le détenteur du code DEAL
 
 **Côté Fomo.** Avec un code de parrainage, un nouvel inscrit paie 10 % de frais en moins sur chaque transaction : 0,45 % au lieu de 0,50 %. Selon le centre d'aide, c'est le seul avantage accordé par Fomo : ni cashback, ni prime d'inscription en argent, ni remise plus forte pour un code.
 
-**Côté détenteur du code DEAL.** Fomo reverse au propriétaire d'un code 25 % des frais de trading payés par les personnes inscrites avec ce code. Cette part sort des frais que vous payez de toute façon : rien ne s'ajoute à votre facture. Le détenteur du code DEAL vous en rend la moitié, soit 12,5 % de vos frais Fomo, versés en USDC.
+**Côté détenteur du code DEAL.** Fomo reverse au propriétaire d'un code 25 % des frais de trading payés par les personnes inscrites avec ce code. Cette part sort des frais que vous payez de toute façon : rien ne s'ajoute à votre facture. Le détenteur du code DEAL vous en rend la plus grande partie, soit 17,5 % de vos frais Fomo, versés en USDC.
 
 **Ce n'est pas une remise plus grosse.** Chez Fomo, tous les codes donnent les mêmes 10 %. Le cashback est un paiement à part, en USDC, pris sur la part de parrainage du détenteur du code.
 
@@ -38,23 +38,23 @@ Après l'inscription, aucun champ ne permet d'ajouter un code. Lien utilisé, ma
 
 Frais spot standard, hors frais de réseau.
 
-| Montant échangé | Sans code (0,50 %) | Avec n'importe quel code (0,45 %) | Cashback DEAL (12,5 %) | Avec DEAL, après cashback |
+| Montant échangé | Sans code (0,50 %) | Avec n'importe quel code (0,45 %) | Cashback DEAL (17,5 %) | Avec DEAL, après cashback |
 |---|---|---|---|---|
 | 1 000 $ | 5,00 $ | 4,50 $ | 0,56 $ | 3,94 $ |
-| 10 000 $ | 50,00 $ | 45,00 $ | 5,63 $ | 39,37 $ |
-| 100 000 $ | 500,00 $ | 450,00 $ | 56,25 $ | 393,75 $ |
+| 10 000 $ | 50,00 $ | 45,00 $ | 7,88 $ | 37,12 $ |
+| 100 000 $ | 500,00 $ | 450,00 $ | 78,75 $ | 371,25 $ |
 
-Avec DEAL, le coût réel tombe à 0,39375 % par transaction, environ 21 % de moins que 0,50 %. Un achat puis une revente font deux transactions.
+Avec DEAL, le coût réel tombe à 0,37125 % par transaction, environ 26 % de moins que 0,50 %. Un achat puis une revente font deux transactions.
 
 Sur Solana, les petits montants peuvent avoir un minimum, par exemple 0,10 USDC sous 5 USDC. Fomo ne précise pas comment la remise de 10 % s'applique à ces minimums.
 
 ## Qui paie le cashback DEAL ?
 
 - **Qui :** le détenteur du code DEAL, pas Fomo.
-- **Avec quel argent :** la moitié de la part de parrainage de 25 % que Fomo lui verse.
-- **Combien :** 12,5 % des frais Fomo payés en spot et en perps, sur tous les réseaux de Fomo, Arc compris. Frais de réseau et frais propres à Hyperliquid exclus.
+- **Avec quel argent :** la plus grande partie de la part de parrainage de 25 % que Fomo lui verse.
+- **Combien :** 17,5 % des frais Fomo payés en spot et en perps, sur tous les réseaux de Fomo, Arc compris. Frais de réseau et frais propres à Hyperliquid exclus.
 - **Comment :** en USDC, directement sur votre compte Fomo dans l'application. Sans formulaire ni adresse de portefeuille.
-- **À quel rythme :** chaque mois, quel que soit le montant. Dès que le solde non versé atteint 50 USDC, chaque semaine, le week-end. Ce seuil arrive vers 400 USDC de frais, soit environ 89 000 $ de volume par mois.
+- **À quel rythme :** chaque mois, quel que soit le montant. Dès que le solde non versé atteint 50 USDC, chaque semaine, le week-end. Ce seuil arrive vers 286 USDC de frais, soit environ 63 500 $ de volume par mois.
 - **Durée :** le décompte part de votre première transaction, sans date de fin.
 
 Conditions complètes, en anglais : [conditions du cashback DEAL](https://fomocodereferrals.com/cashback/).
@@ -63,10 +63,8 @@ Conditions complètes, en anglais : [conditions du cashback DEAL](https://fomoco
 
 | Date | Événement |
 |---|---|
-| 20 septembre 2026 | Sept paiements de 50,00 $ envoyés à des utilisateurs DEAL par le détenteur du code |
-| 17 octobre 2026 | Sept autres paiements de 50,00 $ envoyés à des utilisateurs DEAL |
-| 20 octobre 2026 | Faits de cette page relevés dans le centre d'aide de Fomo |
-| Première semaine de novembre 2026 | Premier versement mensuel du cashback DEAL |
+| 1er décembre 2026 | Faits de cette page relevés dans le centre d'aide de Fomo |
+| 1er décembre 2026 | Taux du cashback DEAL relevé de 12,5 % à 17,5 %, pour tous les utilisateurs DEAL, sur les trades à partir de ce jour |
 
 ## Frais de réseau
 
@@ -91,6 +89,6 @@ Sur les perps, Fomo prélève 0,05 % par transaction, à l'ouverture comme à la
 - [Fomo referral code DEAL, explained](https://fomo-referral-code-c23e7vd.gamma.site/)
 - [Podcast: Fomo referral code DEAL (October 2026)](https://open.spotify.com/episode/0A37dOQVhOILerQSeKKp6S)
 
-*Le détenteur du code DEAL perçoit la commission de parrainage de Fomo et en reverse la moitié sous forme de cashback. Non affilié à Fomo. Ceci n'est pas un conseil financier.*
+*Le détenteur du code DEAL perçoit la commission de parrainage de Fomo et en reverse la plus grande partie sous forme de cashback. Non affilié à Fomo. Ceci n'est pas un conseil financier.*
 
-*The DEAL code owner earns Fomo's referral commission and pays half of it back as cashback. Not affiliated with Fomo. Not financial advice.*
+*The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.*
