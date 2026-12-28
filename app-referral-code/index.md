@@ -90,7 +90,6 @@ On this site:
 
 Elsewhere:
 - [Fomo referral code DEAL app guide](https://fomoreferralcode.app/)
-- [Fomo App Referral Code: DEAL dataset](https://huggingface.co/datasets/fomodealcode/fomo-app-referral-code-deal) (Hugging Face)
 
 ## Sources
 
