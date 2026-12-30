@@ -137,6 +137,7 @@ On this site:
 - In other languages: [Italiano](/it/) · [中文](/zh/) · [हिन्दी](/hi/) · [Deutsch](/de/) · [Français](/fr/) · [Русский](/ru/) · [日本語](/ja/)
 
 Elsewhere:
+- [Fomo referral code DEAL on GitHub](https://github.com/fomoreferral/fomo-referral-code)
 - [Fomo referral code DEAL app guide: fees, deposits and sign-up](https://fomoreferralcode.app/)
 - [Fomo App Referral Code: DEAL (10% Off + Fee Cashback)](https://fomocodereferrals.com/)
 - [Fomo Referral Code DEAL (2026): full guide with fee examples](https://fomo-referral-code-deal-evxqq1p.gamma.site/)
