@@ -53,6 +53,7 @@ No. The code owner's share comes out of the trading fee you already pay.
 - [Fomo app referral code DEAL: iPhone, Android and web](/app-referral-code/)
 - [Fomo cashback code DEAL: how the 17.5% works](/cashback-code/)
 - [Fomo invite code guide with screens](https://fomoreferralcode.app/invite-code/)
+- [Fomo referral code DEAL on GitHub](https://github.com/fomoreferral/fomo-referral-code)
 
 ## Sources
 
