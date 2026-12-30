@@ -57,6 +57,7 @@ The DEAL code owner, out of the 25% referral share Fomo pays them. Fomo pays no 
 - [Fomo cashback code DEAL: how the 17.5% works](/cashback-code/)
 - [Fomo fees and referral code DEAL: data tables](/)
 - [DEAL cashback terms](https://fomoreferralcode.app/cashback/)
+- [Fomo referral code DEAL on GitHub](https://github.com/fomoreferral/fomo-referral-code)
 
 ## Sources
 
