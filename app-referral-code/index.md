@@ -1,14 +1,14 @@
 ---
-title: "Fomo App Referral Code: DEAL for iPhone, Android and Web (2026)"
-description: "The Fomo app referral code is DEAL: 10% Off + Fee Cashback in the Fomo crypto app on iPhone, Android and the web. Where the app asks for the code, the deadline (your first trade) and how to check it worked. Checked 1 December 2026."
+title: "Fomo App Referral Code: DEAL for iPhone, Android and Web (2027)"
+description: "The Fomo app referral code is DEAL: 10% Off + Fee Cashback in the Fomo crypto app on iPhone, Android and the web. Where the app asks for the code, the deadline (your first trade) and how to check it worked. Checked 1 January 2027."
 permalink: /app-referral-code/
 ---
 
-# Fomo App Referral Code: DEAL for iPhone, Android and Web (2026)
+# Fomo App Referral Code: DEAL for iPhone, Android and Web (2027)
 
 The Fomo app referral code is **DEAL**. It works the same way in the Fomo crypto app on iPhone and Android and in the web app at fomo.family, and it gives 10% Off + Fee Cashback: Fomo's standard trading fee drops from 0.50% to 0.45% per trade, and the DEAL code owner returns 17.5% of the Fomo fees you pay, in USDC.
 
-Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (December 2026). Facts checked against Fomo's help center on 1 December 2026.
+Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (January 2027). Facts checked against Fomo's help center on 1 January 2027.
 
 ## Where the Fomo app asks for a referral code
 
