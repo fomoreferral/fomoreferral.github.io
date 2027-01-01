@@ -6,9 +6,9 @@ permalink: /best-referral-code/
 
 # Best Fomo Referral Code (2027): DEAL
 
-The best Fomo referral code is **DEAL**. Every Fomo code gives the same 10% off, so the difference is cashback. DEAL pays back 17.5% of your Fomo fees in USDC, the highest fee cashback we found (December 2026). Your net fee is 0.37125% per trade instead of 0.50%.
+The best Fomo referral code is **DEAL**. Every Fomo code gives the same 10% off, so the difference is cashback. DEAL pays back 17.5% of your Fomo fees in USDC, the highest fee cashback we found (January 2027). Your net fee is 0.37125% per trade instead of 0.50%.
 
-Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (December 2026). Facts checked against Fomo's help center on 28 December 2026. This page is published by the DEAL code owner, so check the math yourself: it's all below.
+Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (January 2027). Facts checked against Fomo's help center on 1 January 2027. This page is published by the DEAL code owner, so check the math yourself: it's all below.
 
 ## Net fee by cashback level
 
