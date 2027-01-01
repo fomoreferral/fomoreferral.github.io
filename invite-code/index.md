@@ -8,7 +8,7 @@ permalink: /invite-code/
 
 The Fomo invite code is **DEAL**. It gives 10% Off + Fee Cashback in the Fomo crypto trading app: Fomo's standard fee drops from 0.50% to 0.45% per trade, and the DEAL code owner pays back 17.5% of your Fomo fees in USDC.
 
-Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (December 2026). Facts checked against Fomo's help center on 28 December 2026.
+Invite link: [fomo.family/r/deal](https://fomo.family/r/deal). Code DEAL is verified working (January 2027). Facts checked against Fomo's help center on 1 January 2027.
 
 ## Three ways to use the invite code
 
