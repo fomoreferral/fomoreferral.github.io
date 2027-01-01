@@ -1,13 +1,15 @@
 ---
-title: "Fomo Fees and Referral Code DEAL: Data Tables (2026)"
-description: "Fomo spot, Solana minimum, major-token and perps fees in tables, plus the numbers behind referral code DEAL's 10% Off + Fee Cashback. Checked 1 December 2026."
+title: "Fomo Fees and Referral Code DEAL: Data Tables (2027)"
+description: "Fomo spot, Solana minimum, major-token and perps fees in tables, plus the numbers behind referral code DEAL's 10% Off + Fee Cashback. Checked 1 January 2027."
 ---
 
-# Fomo Fees and Referral Code DEAL: Data Tables (2026)
+# Fomo Fees and Referral Code DEAL: Data Tables (2027)
 
 DEAL is the Fomo referral code used for every example on this page; signing up through fomo.family/r/deal gives 10% Off + Fee Cashback. Fomo itself pays no cashback: the DEAL cashback is paid by the DEAL code owner.
 
-Last checked: 1 December 2026. Each table lists its Fomo help page source.
+Looking for a Fomo invite code? It is the same thing as a referral code: DEAL, verified working (January 2027). The invite link is fomo.family/r/deal.
+
+Last checked: 1 January 2027. Each table lists its Fomo help page source.
 
 ## Spot fee by network
 
@@ -20,6 +22,9 @@ Last checked: 1 December 2026. Each table lists its Fomo help page source.
 | Ethereum | 0.50% | 0.45% | User pays; shown in the quote |
 | Robinhood Chain | 0.50% | 0.45% | User pays; shown in the quote |
 | Arc | 0.50% | 0.45% | User pays; shown in the quote |
+| Elysium | 0.50% | 0.45% | User pays; shown in the quote |
+| Ink | 0.50% | 0.45% | User pays; shown in the quote |
+| X Layer | 0.50% | 0.45% | User pays; shown in the quote |
 
 Source: [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
 
@@ -34,7 +39,7 @@ Lowest-fee route:
 | 47.50 to 190 USDC | 0.95 USDC |
 | 190 USDC and up | 0.50% |
 
-Other Solana routes: 0.50% with a 0.95 USDC minimum. The route can change from one trade to the next. Fomo doesn't say how the 10% referral discount applies to these minimums.
+Other Solana routes: 0.50% with a 0.95 USDC minimum. The route can change from one trade to the next. A referral code lowers the 0.50% rate only; the fixed amounts on small Solana trades stay the same.
 
 Source: [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo)
 
@@ -53,17 +58,17 @@ Source: [Trading fees on Fomo](https://help.fomo.family/en/articles/14436214-tra
 
 | Item | Value |
 |---|---|
-| Fomo fee | 0.05% per trade, at open and at close |
+| Fomo fee | Up to 0.05% of the position size, at open and at close |
 | Hyperliquid fee | Also applies, on the full leveraged position |
 | Funding | Hourly, a separate cost |
 | Exact fee | Shown on the order screen |
-| Moving money to or from the perps balance | Free and instant |
+| Moving money to or from the perps balance | No Fomo fee; usually within a few minutes |
 | Minimum in / out | 5 USDC / 2 USDC |
 | Minimum position | 15 USDC |
-| Max leverage | BTC 40x, ETH 25x, SOL 20x, most altcoins 10x |
+| Max leverage | BTC 40x, ETH 25x, SOL 20x, most others 3x, 5x or 10x |
 | U.S. Persons | Not available (no VPN workarounds) |
 
-Fomo's page doesn't say whether its 0.05% is on the margin or the full position, or whether the 10% referral discount applies to perps.
+Fomo's perps page doesn't mention the 10% referral discount.
 
 Sources: [Perps trading fees](https://help.fomo.family/en/articles/15453645-perps-trading-fees), [Leverage on perps](https://help.fomo.family/en/articles/15451940-leverage-on-perps)
 
@@ -72,12 +77,13 @@ Sources: [Perps trading fees](https://help.fomo.family/en/articles/15453645-perp
 | Item | Value |
 |---|---|
 | Referral link | fomo.family/r/ + username (the username is the code) |
+| Invite code | The same thing as a referral code |
 | New user's discount | 10% off trading fees (0.50% to 0.45% per trade) |
 | Code owner's share | 25% of the new user's trading fees |
-| Networks listed for that share | Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain |
+| Networks listed for that share | Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium, Ink, X Layer |
 | Extra cost to the new user | None; the share comes out of the fee already paid |
-| When the code is applied | Sign-up screen only; no field to add one later |
-| No referrer recorded | In the app: Profile > Settings > Help and Support > Contact Support |
+| When the code is applied | Through the invite link, during web set-up, or when the mobile app asks at log-in; the first trade is the deadline |
+| No referrer recorded | In the app: Portfolio tab > gear icon > Help and Support > Contact support |
 | Change a recorded referrer | Not possible |
 | Cashback, cash bonus or bigger discount from Fomo | None described |
 
@@ -118,11 +124,7 @@ Source for the 10% discount and the 25% share: [How referral codes and fee disco
 | Weekly level in practice | About 286 USDC of fees, about $63,500 traded in a month |
 | Counting starts | First trade |
 | End date | None |
-| Full terms | [DEAL cashback terms](https://fomo-deal-cashback-mbs6j3a.gamma.site/) |
-
-|---|---|
-
-Source (the 25% share): [How referral codes and fee discounts work](https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work)
+| Full terms | [DEAL cashback terms](https://fomoreferralcode.app/cashback/) |
 
 ## More DEAL guides
 
@@ -168,5 +170,6 @@ Read more about Fomo referral code DEAL:
 - 22 November 2026: added the Fomo app referral code page.
 - 4 December 2026: cashback rate updated to 17.5% (raised from 12.5% on 1 December 2026).
 - 28 December 2026: added the invite code and best referral code pages; removed outdated links.
+- 1 January 2027: all tables re-checked; Elysium, Ink and X Layer added; perps and invite code details updated.
 
 The DEAL code owner earns Fomo's referral commission and pays most of it back as cashback. Not affiliated with Fomo. Not financial advice.
